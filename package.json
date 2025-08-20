@@ -7,5 +7,8 @@
   "devDependencies": {
     "@types/react": "^19.1.10",
     "typescript": "~5.8.3"
-  }
+  },
+  "scripts": {
+  "web-build": "expo build:web"
+}
 }
